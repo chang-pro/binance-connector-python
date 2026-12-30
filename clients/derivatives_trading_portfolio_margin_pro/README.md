@@ -3,15 +3,15 @@
 [![Build Status](https://img.shields.io/github/actions/workflow/status/binance/binance-connector-python/ci.yaml)](https://github.com/binance/binance-connector-python/actions)
 [![Open Issues](https://img.shields.io/github/issues/binance/binance-connector-python)](https://github.com/binance/binance-connector-python/issues)
 [![Code Style: Black](https://img.shields.io/badge/code_style-black-black)](https://black.readthedocs.io/en/stable/)
-[![PyPI version](https://img.shields.io/pypi/v/binance-sdk-derivatives-trading-portfolio-margin)](https://pypi.python.org/pypi/binance-sdk-derivatives-trading-portfolio-margin)
-[![PyPI Downloads](https://img.shields.io/pypi/dm/binance-sdk-derivatives-trading-portfolio-margin.svg)](https://pypi.org/project/binance-sdk-derivatives-trading-portfolio-margin/)
-[![Python version](https://img.shields.io/pypi/pyversions/binance-sdk-derivatives-trading-portfolio-margin)](https://www.python.org/downloads/)
+[![PyPI version](https://img.shields.io/pypi/v/binance-sdk-derivatives-trading-portfolio-margin-pro)](https://pypi.python.org/pypi/binance-sdk-derivatives-trading-portfolio-margin-pro)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/binance-sdk-derivatives-trading-portfolio-margin-pro.svg)](https://pypi.org/project/binance-sdk-derivatives-trading-portfolio-margin-pro/)
+[![Python version](https://img.shields.io/pypi/pyversions/binance-sdk-derivatives-trading-portfolio-margin-pro)](https://www.python.org/downloads/)
 [![Known Vulnerabilities](https://img.shields.io/badge/security-scanned-brightgreen)](https://github.com/binance/binance-connector-python/security)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-This is a client library for the Binance Derivatives Trading Portfolio Margin Pro SDK API, enabling developers to interact programmatically with Binance's API to suit their derivative trading needs, through three distinct endpoints:
-- [REST API](./src/binance_sdk_derivatives_trading_portfolio_margin/rest_api/rest_api.py)
-- [Websocket Streams](./src/binance_sdk_derivatives_trading_portfolio_margin/websocket_streams/websocket_streams.py)
+This is a client library for the Binance Derivatives Trading Portfolio Margin Pro SDK API, enabling developers to interact programmatically with Binance's API to suit their derivative trading needs, through two interfaces:
+- [REST API](./src/binance_sdk_derivatives_trading_portfolio_margin_pro/rest_api/rest_api.py)
+- [Websocket Streams](./src/binance_sdk_derivatives_trading_portfolio_margin_pro/websocket_streams/websocket_streams.py)
 
 ## Table of Contents
 
